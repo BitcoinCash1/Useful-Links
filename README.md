@@ -24,7 +24,7 @@ See below a list of useful websites, software and other resources related to Bit
 ## Node software
 
 - [bitcoincashnode.org](https://bitcoincashnode.org) - [Source code](https://gitlab.com/bitcoin-cash-node/bitcoin-cash-node) - Bitcoin Cash Node (a.k.a. BCHN) written in C++
-- [bitcoinverde.org](https://bitcoinverde.org) - [Source code](https://github.com/SoftwareVerde/bitcoin-verde) - Bitcoin Verde Java full-node implementation
+- [Bitcoin Verde](https://github.com/SoftwareVerde/bitcoin-verde) - Bitcoin Verde Java full-node implementation
 - [flowee.org](https://flowee.org/products/hub/) - [Source code](https://codeberg.org/Flowee/thehub/) - Flowee The Hub written in C++
 - [bchd.cash](https://bchd.cash) - [Source code](https://github.com/gcash/bchd) - BCHD written in Go 
 - [kth.cash](https://kth.cash/) - [Source code](https://github.com/k-nuth/kth) - Knuth written in C++
@@ -54,7 +54,6 @@ See below a list of useful websites, software and other resources related to Bit
 - [electroncash.org](https://electroncash.org/) - Android and iOS support (+ direct APK)
 - [selene.cash](https://selene.cash/)  - Android and iOS support (+ direct APK)
 - [wallet.bitcoin.com](https://wallet.bitcoin.com/)- Android and iOS support (+direct APK on GitHub)
-- [zapit](https://www.zapit.io) - Android and iOS support (+ direct APK)
 - [paytaca.com](https://www.paytaca.com/) - Android (iOS version in still in Beta)
 - [edge.app](https://edge.app/) - Android and iOS support (+ direct APK)
 
@@ -69,7 +68,7 @@ See below a list of useful websites, software and other resources related to Bit
 ### Browser
 
 - [bchn-wallet.fullstack.cash](https://bchn-wallet.fullstack.cash/) - [Source code](https://github.com/Permissionless-Software-Foundation/gatsby-ipfs-web-wallet) - Static Javascript Web-wallet without login / telemetry
-- [pos.cash](https://pos.cash/) - [Source code](https://github.com/softwareverde/pos-cash) - Web-based point of sale client
+- [POS Cash](https://github.com/softwareverde/pos-cash) - Web-based point of sale client
 
 ## Simple Payment Verification (SPV)
 
@@ -86,7 +85,6 @@ See below a list of useful websites, software and other resources related to Bit
 **Other Bitcoin Cash git projects:**
 
 - [gitlab.com](https://gitlab.com/bitcoincash1)
-- [codeberg.org](https://codeberg.org/bitcoincash)
 
 ## Video Channels
 
