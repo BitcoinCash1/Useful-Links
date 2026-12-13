@@ -39,7 +39,7 @@ See below a list of useful websites, software and other resources related to Bit
 - [bch.loping.net](https://bch.loping.net)
 - [blockexplorer.one](https://blockexplorer.one/bitcoin-cash/mainnet)
 - [blockchair.com](https://blockchair.com/bitcoin-cash)
-- [explorer.bch.ninja](https://explorer.bch.ninja/)
+- [explorer.selene.cash](https://explorer.selene.cash/)
 
 ## Protocol Reference
 
@@ -53,6 +53,8 @@ See below a list of useful websites, software and other resources related to Bit
 
 - [electroncash.org](https://electroncash.org/) - Android and iOS support (+ direct APK)
 - [selene.cash](https://selene.cash/)  - Android and iOS support (+ direct APK)
+- [Flowee Pay](https://flowee.org/products/pay/) - Bitcoin Cash wallet for Android (+ direct APK)
+- [OPTN Wallet](https://www.optnlabs.com/wallet) - Self-custody Bitcoin Cash and CashTokens wallet for Android
 - [wallet.bitcoin.com](https://wallet.bitcoin.com/)- Android and iOS support (+direct APK on GitHub)
 - [paytaca.com](https://www.paytaca.com/) - Android (iOS version in still in Beta)
 - [edge.app](https://edge.app/) - Android and iOS support (+ direct APK)
@@ -60,6 +62,7 @@ See below a list of useful websites, software and other resources related to Bit
 ### Desktop
 
 - [electroncash.org](https://electroncash.org/) - Windows, Mac OSX and Linux support
+- [Flowee Pay](https://flowee.org/products/pay/) - Bitcoin Cash wallet with Linux packages
 - [trezor.io](https://trezor.io/trezor-suite) - Windows, Mac OSX and Linux support
 - [leger.com](https://www.ledger.com/ledger-live) - Windows, Mac OSX and Linux support
 
@@ -67,6 +70,7 @@ See below a list of useful websites, software and other resources related to Bit
 
 ### Browser
 
+- [Cashonize](https://cashonize.com/) - Open-source, self-custody Bitcoin Cash wallet with CashTokens and BCH app support
 - [bchn-wallet.fullstack.cash](https://bchn-wallet.fullstack.cash/) - [Source code](https://github.com/Permissionless-Software-Foundation/gatsby-ipfs-web-wallet) - Static Javascript Web-wallet without login / telemetry
 - [POS Cash](https://github.com/softwareverde/pos-cash) - Web-based point of sale client
 
