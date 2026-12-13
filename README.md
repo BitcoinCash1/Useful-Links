@@ -10,10 +10,12 @@ See below a list of useful websites, software and other resources related to Bit
 - [cashtokens.org](https://cashtokens.org/) - Tokens on Bitcoin Cash
 - [bitcoinmap.cash](https://bitcoinmap.cash/) - Bitcoin Cash Map
 - [map.bitcoin.com](https://map.bitcoin.com/) - Also a Bitcoin Cash Map
+- [Paytaca Map](https://map.paytaca.com/) - Map and directory of merchants that accept Bitcoin Cash
 - [cashnodes.io](https://cashnodes.io/) - Bitcoin Cash Nodes overview
 - [awesomebitcoin.cash](https://awesomebitcoin.cash/) - Just another overview of Bitcoin Cash projects & resources
 - [minisatoshi.cash](https://minisatoshi.cash) - Another overview website of projects, social links and more
 - [bitcoiniscash.org](https://bitcoiniscash.org) - Background information and getting started
+- [1KBCH Ecosystem](https://1kbch.com/ecosystem/) - Bitcoin Cash project directory with a community voting leaderboard
 
 ## Social links
 
@@ -81,6 +83,9 @@ See below a list of useful websites, software and other resources related to Bit
 
 ## Other sites
 
+- [Stamps.Cash](https://stamps.cash/) - Create and redeem Bitcoin Cash gifts in stamp form
+- [Cauldron DEX](https://www.cauldron.quest/) - Decentralized exchange for swapping BCH and CashTokens
+- [Bitgree](https://www.bitgree.com/) - Peer-to-peer marketplace for buying products from online retailers with Bitcoin Cash
 - [read.cash](https://read.cash/) - Blogging platform for the Bitcoin Cash community
 - [memo.cash](https://memo.cash) - Bitcoin Cash social network (alternative for Twitter)
 - [smartbch.org](https://smartbch.org/) - SmartBCH is a sidechain for Bitcoin Cash
