@@ -11,7 +11,7 @@ See below a list of useful websites, software and other resources related to Bit
 - [bitcoinmap.cash](https://bitcoinmap.cash/) - Bitcoin Cash Map
 - [map.bitcoin.com](https://map.bitcoin.com/) - Also a Bitcoin Cash Map
 - [Paytaca Map](https://map.paytaca.com/) - Map and directory of merchants that accept Bitcoin Cash
-- [cashnodes.io](https://cashnodes.io/) - Bitcoin Cash Nodes overview
+- [nodemap.cash](https://nodemap.cash/) - Bitcoin Cash Nodes overview
 - [awesomebitcoin.cash](https://awesomebitcoin.cash/) - Just another overview of Bitcoin Cash projects & resources
 - [minisatoshi.cash](https://minisatoshi.cash) - Another overview website of projects, social links and more
 - [bitcoiniscash.org](https://bitcoiniscash.org) - Background information and getting started
