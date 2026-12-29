@@ -90,6 +90,7 @@ See below a list of useful websites, software and other resources related to Bit
 - [memo.cash](https://memo.cash) - Bitcoin Cash social network (alternative for Twitter)
 - [smartbch.org](https://smartbch.org/) - SmartBCH is a sidechain for Bitcoin Cash
 - [helpme.cash](https://helpme.cash/) - Bitcoin Cash overview page
+- [BitcoinSOS](https://bitcoinsos.org) - Giving site: people facing serious illness, accidents or disasters can publish an appeal with their own BCH receiving address, and supporters send BCH straight to it
 
 **Other Bitcoin Cash git projects:**
 
